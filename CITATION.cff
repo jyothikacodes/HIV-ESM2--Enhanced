@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "HIV-ESM2-Enhanced"
+version: "0.1.0"
+doi: ""
+authors:
+  - family-names: YourLastName
+    given-names: YourFirstName
+    affiliation: Your Affiliation
+date-released: 2026-07-26
