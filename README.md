@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **This repository is superseded and archived. Do not use its results.**
+>
+> This was exploratory, early-stage work. Its evaluation used **ungrouped cross-validation**, which does not prevent identical or near-identical HIV sequences from appearing in both training and test folds. Any performance figures in this repository are therefore **optimistically biased and should not be cited**.
+>
+> The work was redesigned with strict sequence-disjoint splits, matched baselines, multi-seed training, and cluster-bootstrap inference. All current results, code, and documentation live in:
+>
+> ### → **[jyothikacodes/HIV-ESM2-Research](https://github.com/jyothikacodes/HIV-ESM2-Research)**
+>
+> This repository is retained read-only for provenance and transparency only.
+
+---
+
 # HIV-ESM2-Enhanced
 
 HIV-ESM2-Enhanced is a reproducible research pipeline for HIV-1 drug resistance prediction using ESM-2 sequence representations. The repository is organized as a publication-ready analysis workflow with modular source code, numbered notebooks, and clear data-handling guidance.
